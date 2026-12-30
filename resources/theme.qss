@@ -1,0 +1,622 @@
+/* Snail - classic desktop theme generated from app/DesignTokens.h.
+   No raw colours, font sizes, spacing or radii belong in this file. */
+
+* {
+    font-family: {fontUiFamily};
+    font-size: {fontChildLabelSize};
+    color: {colorTextStandard};
+}
+
+/* ---------- Client-area canvas (native OS title bar sits above it) ---------- */
+QWidget#windowFrame {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorCanvasTop}, stop: 1 {colorCanvasBottom});
+    border: none;
+}
+QWidget#contentArea {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorCanvasTop}, stop: 1 {colorCanvasBottom});
+}
+
+/* ---------- Menu bar and popup menus (bar background is painted by TexturedMenuBar) ---------- */
+QMenuBar {
+    background: transparent;
+    color: {colorTextStandard};
+    font-size: {fontMenuSize};
+    font-weight: {fontMenuWeight};
+    border: none;
+    padding-left: {metricMenuLeftInset};
+    padding-right: {space4};
+}
+QMenuBar::item {
+    background: transparent;
+    color: {colorTextStandard};
+    padding: {metricMenuItemPadV} {metricMenuItemPadH};
+    margin: 0px;
+}
+QMenuBar::item:selected {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSelectionTop}, stop: 1 {colorSelectionMid});
+    border: {stroke1} solid {colorActiveTabBorder};
+    color: {colorTextSelected};
+}
+QMenuBar::item:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSelectionMid}, stop: 1 {colorSelectionTop});
+    border: {stroke1} solid {colorBevelDark};
+    color: {colorTextSelected};
+}
+QMenu {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTableHeader}, stop: 1 {colorTableWell});
+    color: {colorTextStandard};
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+    padding: {metricMenuPopupPad};
+    font-size: {fontChildLabelSize};
+}
+QMenu::item {
+    background: transparent;
+    color: {colorTextStandard};
+    padding: {metricMenuPopupItemPadV} {metricMenuPopupItemPadH} {metricMenuPopupItemPadV} {space12};
+}
+QMenu::item:selected {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSelectionTop}, stop: 1 {colorSelection});
+    border: {stroke1} solid {colorActiveTabBorder};
+    color: {colorTextSelected};
+}
+QMenu::item:disabled {
+    color: {colorPlaceholderDisabledText};
+}
+QMenu::separator {
+    height: {stroke1};
+    background-color: {colorDivider};
+    margin: {space3} {space4};
+}
+
+/* ---------- Now Playing hero ---------- */
+QFrame#heroPanel {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorHeroTop},
+                                stop: 0.55 {colorCanvasBottom},
+                                stop: 1 {colorHeroBottom});
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+}
+QLabel#artwork {
+    background-color: {colorTableWell};
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+    padding: 0px;
+}
+QLabel#heroTitle {
+    color: {colorTextPrimary};
+    font-size: {fontHeroTitleSize};
+    font-weight: {fontHeroTitleWeight};
+    background: transparent;
+}
+QLabel#heroArtist {
+    color: {colorTextHeroArtist};
+    font-size: {fontHeroArtistSize};
+    font-weight: {fontHeroArtistWeight};
+    background: transparent;
+}
+QLabel#heroAlbum {
+    color: {colorTextHeroAlbum};
+    font-size: {fontHeroAlbumSize};
+    font-weight: {fontHeroAlbumWeight};
+    background: transparent;
+}
+QLabel#heroFormat {
+    color: {colorTextHeroFormat};
+    font-size: {fontHeroFormatSize};
+    font-weight: {fontHeroFormatWeight};
+    background: transparent;
+}
+QLabel#timeLabel {
+    color: {colorTextTime};
+    font-size: {fontTimeSize};
+    font-weight: {fontTimeWeight};
+    background: transparent;
+}
+QLabel#volumeValue {
+    color: {colorTextControl};
+    font-size: {fontChildLabelSize};
+    font-weight: {fontControlValueWeight};
+    background: transparent;
+}
+QFrame#controlDivider {
+    background-color: {colorBevelDark};
+    border: none;
+    border-left: {stroke1} solid {colorBevelRaised};
+}
+
+/* ---------- Sliders (recessed tracks, raised metallic handles) ---------- */
+QSlider#seekSlider {
+    background: transparent;
+    min-height: {metricSeekThumbHeight};
+    max-height: {metricSeekThumbHeight};
+}
+QSlider#seekSlider::groove:horizontal {
+    height: {metricSeekGrooveHeight};
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorBevelDark}, stop: 1 {colorTableSurroundTop});
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+}
+QSlider#seekSlider::sub-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSliderStart}, stop: 1 {colorSliderEnd});
+    border: {stroke1} solid {colorBevelDark};
+}
+QSlider#seekSlider::add-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSliderUnfilled}, stop: 1 {colorTableWell});
+    border: {stroke1} solid {colorBevelDark};
+}
+QSlider#seekSlider::handle:horizontal {
+    width: {metricSeekThumbWidth};
+    margin: {metricSeekThumbMarginV} 0px;
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorThumbHighlight},
+                                stop: 0.45 {colorThumb},
+                                stop: 1 {colorThumbBottom});
+    border: {stroke1} solid {colorThumbBorder};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+}
+QSlider#seekSlider::handle:horizontal:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTextSecondary}, stop: 0.45 {colorThumbHighlight}, stop: 1 {colorThumb});
+    border-top-color: {colorPlaceholderFocus};
+}
+QSlider#seekSlider::handle:horizontal:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorMetalPressedTop}, stop: 1 {colorMetalPressedBottom});
+}
+
+QSlider#volumeSlider {
+    background: transparent;
+    min-height: {metricVolumeThumbHeight};
+    max-height: {metricVolumeThumbHeight};
+}
+QSlider#volumeSlider::groove:horizontal {
+    height: {metricVolumeGrooveHeight};
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorBevelDark}, stop: 1 {colorTableSurroundTop});
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+}
+QSlider#volumeSlider::sub-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSliderStart}, stop: 1 {colorSliderEnd});
+    border: {stroke1} solid {colorBevelDark};
+}
+QSlider#volumeSlider::add-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSliderUnfilled}, stop: 1 {colorTableWell});
+    border: {stroke1} solid {colorBevelDark};
+}
+QSlider#volumeSlider::handle:horizontal {
+    width: {metricVolumeThumbWidth};
+    margin: {metricVolumeThumbMarginV} 0px;
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorThumbHighlight},
+                                stop: 0.45 {colorThumb},
+                                stop: 1 {colorThumbBottom});
+    border: {stroke1} solid {colorThumbBorder};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+}
+QSlider#volumeSlider::handle:horizontal:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTextSecondary}, stop: 0.45 {colorThumbHighlight}, stop: 1 {colorThumb});
+    border-top-color: {colorPlaceholderFocus};
+}
+
+/* ---------- Sidebar ---------- */
+QWidget#sidebarPanel {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSidebarTop}, stop: 1 {colorSidebarBottom});
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+}
+QScrollArea#sidebarScroll {
+    background: transparent;
+    border: none;
+}
+QWidget#sidebarContent {
+    background: transparent;
+}
+QScrollBar:vertical {
+    background-color: {colorTableWell};
+    width: {metricScrollbarWidth};
+    margin: 0px;
+    border: none;
+    border-left: {stroke1} solid {colorBevelDark};
+}
+QScrollBar::handle:vertical {
+    background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
+                                stop: 0 {colorThumbHighlight},
+                                stop: 0.5 {colorThumb},
+                                stop: 1 {colorThumbBottom});
+    border: {stroke1} solid {colorThumbBorder};
+    border-radius: {metricScrollbarThumbRadius};
+    margin: {space2};
+    min-height: {space24};
+}
+QScrollBar::handle:vertical:hover {
+    border-color: {colorPlaceholderFocus};
+    background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
+                                stop: 0 {colorTextSecondary},
+                                stop: 0.5 {colorThumbHighlight},
+                                stop: 1 {colorThumb});
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorWindowButtonTop}, stop: 1 {colorWindowButtonBottom});
+    border: {stroke1} solid {colorWindowButtonBorder};
+    height: {metricScrollbarArrowSize};
+    subcontrol-origin: margin;
+}
+QScrollBar::add-line:vertical {
+    subcontrol-position: bottom;
+}
+QScrollBar::sub-line:vertical {
+    subcontrol-position: top;
+}
+QScrollBar::up-arrow:vertical {
+    image: url(:/icons/scroll-up.svg);
+    width: {metricScrollbarArrowGlyphSize};
+    height: {metricScrollbarArrowGlyphSize};
+}
+QScrollBar::down-arrow:vertical {
+    image: url(:/icons/scroll-down.svg);
+    width: {metricScrollbarArrowGlyphSize};
+    height: {metricScrollbarArrowGlyphSize};
+}
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+/* ---------- Physical raised tabs ---------- */
+QTabWidget#contentTabs::pane {
+    border: none;
+    background: transparent;
+    top: 0px;
+}
+QTabWidget#contentTabs::tab-bar {
+    alignment: left;
+    left: 0px;
+}
+QTabWidget#contentTabs > QTabBar {
+    background: transparent;
+}
+QTabBar#contentTabBar::tab {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTabInactiveTop}, stop: 1 {colorTabInactiveBottom});
+    color: {colorTextInactiveTab};
+    font-size: {fontTabActiveSize};
+    font-weight: {fontTabInactiveWeight};
+    border: {stroke1} solid {colorBevelDark};
+    border-top-color: {colorBevelRaised};
+    border-left-color: {colorBevelRaised};
+    margin-right: {space2};
+    margin-top: {space2};
+    padding: 0px;
+    min-width: {metricTabWidth};
+    max-width: {metricTabWidth};
+    min-height: {metricTabInactiveHeight};
+    max-height: {metricTabInactiveHeight};
+}
+QTabBar#contentTabBar::tab:hover {
+    color: {colorTextPrimary};
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSelectionTop}, stop: 1 {colorTabInactiveBottom});
+}
+QTabBar#contentTabBar::tab:selected {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTabTop},
+                                stop: 0.55 {colorTabMid},
+                                stop: 1 {colorTabBottom});
+    color: {colorTabText};
+    font-weight: {fontTabActiveWeight};
+    border: {stroke1} solid {colorBevelDark};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorActiveTabBorder};
+    border-right-color: {colorActiveTabBorder};
+    margin-top: 0px;
+    min-height: {metricTabHeight};
+    max-height: {metricTabHeight};
+}
+
+/* ---------- Table panel and inset table ---------- */
+QFrame#tablePanel {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTableSurroundTop}, stop: 1 {colorTableSurroundBottom});
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+}
+QTableView#trackTable {
+    background-color: {colorTableWell};
+    alternate-background-color: {colorRowEven};
+    color: {colorTextTableBody};
+    font-size: {fontTableBodySize};
+    font-weight: {fontTableBodyWeight};
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+    gridline-color: {colorRowLine};
+    selection-background-color: transparent;
+    selection-color: {colorTextTableBody};
+    outline: none;
+}
+QTableView#trackTable::item {
+    border: none;
+    border-bottom: {stroke1} solid {colorRowLine};
+    padding-left: {metricCellPadH};
+    padding-right: {metricCellPadH};
+}
+QHeaderView#trackHeader {
+    background-color: {colorTableHeader};
+    border: none;
+}
+QHeaderView#trackHeader::section {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTableHeaderTop}, stop: 1 {colorTableHeader});
+    color: {colorTextTableHeader};
+    font-size: {fontTableHeaderSize};
+    font-weight: {fontTableHeaderWeight};
+    border: none;
+    border-right: {stroke1} solid {colorBevelDark};
+    border-bottom: {stroke1} solid {colorBevelDark};
+    padding-left: {metricCellPadH};
+    padding-right: {metricCellPadH};
+}
+QTableCornerButton::section {
+    background-color: {colorTableHeader};
+    border: none;
+}
+
+/* ---------- Placeholder page ---------- */
+QFrame#libraryPlaceholderPage {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorTableSurroundTop}, stop: 1 {colorTableSurroundBottom});
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+}
+QLabel#placeholderHeading {
+    color: {colorTextPrimary};
+    font-size: {fontPlaceholderHeadingSize};
+    font-weight: {fontTabActiveWeight};
+    background: transparent;
+}
+QLabel#placeholderBody {
+    color: {colorTextMuted};
+    font-size: {fontChildLabelSize};
+    background: transparent;
+}
+
+/* ---------- Status bar ---------- */
+QFrame#statusBar {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorStatusTop}, stop: 1 {colorStatusBottom});
+    border: {stroke1} solid {colorBevelDark};
+    border-top-color: {colorBevelRaised};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+}
+QLabel#statusLeft {
+    color: {colorTextStatusLeft};
+    font-size: {fontStatusSize};
+    font-weight: {fontStatusLeftWeight};
+    background: transparent;
+}
+QLabel#statusMeta {
+    color: {colorTextStatusMeta};
+    font-size: {fontStatusSize};
+    font-weight: {fontStatusMetaWeight};
+    background: transparent;
+}
+QFrame#statusDivider {
+    background-color: {colorBevelDark};
+    border: none;
+    border-left: {stroke1} solid {colorBevelRaised};
+}
+
+/* ---------- Dialogs and shared classic controls (open states were [UNCLEAR]) ---------- */
+QDialog {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorCanvasTop}, stop: 1 {colorCanvasBottom});
+    color: {colorTextStandard};
+}
+QLabel#loginTitle,
+QLabel#dialogTitle {
+    color: {colorTextPrimary};
+    font-size: {fontHeroTitleSize};
+    font-weight: {fontHeroTitleWeight};
+    background: transparent;
+}
+QLabel#mutedLabel {
+    color: {colorTextMuted};
+    font-size: {fontChildLabelSize};
+    background: transparent;
+}
+QLabel#sectionLabel {
+    color: {colorTextAccent};
+    font-size: {fontChildLabelSize};
+    font-weight: {fontChildSelectedWeight};
+    background: transparent;
+}
+QLabel#loginStatus {
+    color: {colorTextAccent};
+    font-size: {fontChildLabelSize};
+    background: transparent;
+}
+QFrame#separator {
+    color: {colorBevelDark};
+    background-color: {colorBevelDark};
+    border: none;
+    border-top: {stroke1} solid {colorBevelRaised};
+    max-height: {stroke1};
+}
+QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorControlTop},
+                                stop: 0.5 {colorControlMid},
+                                stop: 1 {colorControlBottom});
+    border: {stroke1} solid {colorBevelRaised};
+    border-top-color: {colorHighlightSpec};
+    border-left-color: {colorBevelRaised};
+    border-right-color: {colorBevelDark};
+    border-bottom-color: {colorBevelDark};
+    color: {colorTextControl};
+    font-size: {fontChildLabelSize};
+    font-weight: {fontChildLabelWeight};
+    min-height: {metricDialogButtonHeight};
+    padding: 0px {space12};
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorMetalHoverTop}, stop: 1 {colorMetalHoverBottom});
+    border-top-color: {colorPlaceholderFocus};
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorMetalPressedTop}, stop: 1 {colorMetalPressedBottom});
+    border-top-color: {colorBevelDark};
+    border-left-color: {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+}
+QPushButton:focus {
+    border-top-color: {colorPlaceholderFocus};
+}
+QPushButton:disabled {
+    background: {colorPlaceholderDisabledSurface};
+    border-color: {colorBevelDark};
+    color: {colorPlaceholderDisabledText};
+}
+QPushButton#primaryButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorMetalCheckedTop},
+                                stop: 0.5 {colorMetalCheckedMid},
+                                stop: 1 {colorMetalCheckedBottom});
+    border-color: {colorActiveTabBorder};
+    border-top-color: {colorHighlightSpec};
+    color: {colorTextPrimary};
+    font-weight: {fontChildSelectedWeight};
+}
+QPushButton#primaryButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 {colorSelectionTop}, stop: 1 {colorSelection});
+    border-top-color: {colorPlaceholderFocus};
+}
+QLineEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox {
+    background-color: {colorWell};
+    color: {colorTextStandard};
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+    padding: {metricInputPadV} {metricInputPadH};
+    selection-background-color: {colorSelection};
+    selection-color: {colorTextSelected};
+    min-height: {metricDialogButtonHeight};
+}
+QLineEdit:focus,
+QComboBox:focus,
+QSpinBox:focus,
+QDoubleSpinBox:focus {
+    border-color: {colorPlaceholderFocus};
+}
+QLineEdit:disabled,
+QComboBox:disabled,
+QSpinBox:disabled {
+    background-color: {colorPlaceholderDisabledSurface};
+    color: {colorPlaceholderDisabledText};
+}
+QComboBox::drop-down {
+    border: none;
+    border-left: {stroke1} solid {colorBevelDark};
+    width: {space18};
+}
+QComboBox QAbstractItemView {
+    background-color: {colorTableHeader};
+    color: {colorTextStandard};
+    border: {stroke1} solid {colorBevelRaised};
+    selection-background-color: {colorSelection};
+    selection-color: {colorTextSelected};
+    outline: none;
+}
+QCheckBox {
+    color: {colorTextStandard};
+    spacing: {space6};
+    background: transparent;
+}
+QCheckBox::indicator {
+    width: {space12};
+    height: {space12};
+    background-color: {colorWell};
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+}
+QCheckBox::indicator:checked {
+    background-color: {colorEqualizerIcon};
+    border-color: {colorActiveTabBorder};
+}
+QCheckBox::indicator:hover {
+    border-color: {colorPlaceholderFocus};
+}
+QListWidget,
+QListView {
+    background-color: {colorTableWell};
+    alternate-background-color: {colorRowEven};
+    color: {colorTextStandard};
+    border: {stroke1} solid {colorBevelDark};
+    border-bottom-color: {colorBevelRaised};
+    border-right-color: {colorBevelRaised};
+    outline: none;
+    selection-background-color: {colorSelection};
+    selection-color: {colorTextSelected};
+}
+QListWidget::item {
+    padding: {space4} {space6};
+}
+QListWidget::item:selected {
+    background-color: {colorSelection};
+    color: {colorTextSelected};
+}
+QToolTip {
+    background-color: {colorTableHeader};
+    color: {colorTextPrimary};
+    border: {stroke1} solid {colorBevelRaised};
+    padding: {space3};
+}

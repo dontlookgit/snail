@@ -1,0 +1,26 @@
+# Build trees and packaged output
+/build/
+/dist/
+/out/
+CMakeUserPresets.json
+
+# Local tooling
+.vscode/
+.idea/
+*.user
+*.log
+*.tmp
+
+# Runtime artifacts and credentials that should never be committed
+*.arl
+arl.txt
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*askpass*
+*.token
+*.pat
+.github-token

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B2148"/>
+      <stop offset="0.55" stop-color="#17122A"/>
+      <stop offset="1" stop-color="#0C0A14"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#3A2B5C"/>
+      <stop offset="0.5" stop-color="#1E1833"/>
+      <stop offset="1" stop-color="#0E0C18"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#F5F1FC"/>
+      <stop offset="0.55" stop-color="#CFC7E4"/>
+      <stop offset="1" stop-color="#8D84B3"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#F4E6EF"/>
+      <stop offset="1" stop-color="#C9B3D1"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A4262"/>
+      <stop offset="0.5" stop-color="#242032"/>
+      <stop offset="1" stop-color="#111019"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B18CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B18CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bokeh" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9B6CE0" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#6C458A" stop-opacity="0"/>
+    </radialGradient>
+    <g id="blossom">
+      <ellipse rx="17" ry="10" fill="#8A5CB2" transform="rotate(0) translate(16 0)"/>
+      <ellipse rx="17" ry="10" fill="#9D74C7" transform="rotate(72) translate(16 0)"/>
+      <ellipse rx="17" ry="10" fill="#7B4EA3" transform="rotate(144) translate(16 0)"/>
+      <ellipse rx="17" ry="10" fill="#A988D2" transform="rotate(216) translate(16 0)"/>
+      <ellipse rx="17" ry="10" fill="#8F63B9" transform="rotate(288) translate(16 0)"/>
+      <circle r="5" fill="#E9D7FF"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="620" cy="130" r="260" fill="url(#bokeh)"/>
+  <circle cx="130" cy="210" r="220" fill="url(#bokeh)"/>
+  <circle cx="690" cy="520" r="230" fill="url(#bokeh)"/>
+  <circle cx="420" cy="410" r="330" fill="url(#glow)" opacity="0.35"/>
+
+  <!-- background blossom silhouettes -->
+  <g opacity="0.55">
+    <use xlink:href="#blossom" transform="translate(612 86) scale(1.4)"/>
+    <use xlink:href="#blossom" transform="translate(704 176) scale(0.9)"/>
+    <use xlink:href="#blossom" transform="translate(566 192) scale(0.75)"/>
+    <use xlink:href="#blossom" transform="translate(676 292) scale(1.1)"/>
+    <use xlink:href="#blossom" transform="translate(760 390) scale(0.8)"/>
+    <use xlink:href="#blossom" transform="translate(96 142) scale(1.0)"/>
+    <use xlink:href="#blossom" transform="translate(150 310) scale(0.7)"/>
+    <use xlink:href="#blossom" transform="translate(54 470) scale(0.9)"/>
+    <use xlink:href="#blossom" transform="translate(742 640) scale(0.85)"/>
+  </g>
+
+  <!-- hood and shoulders -->
+  <path d="M120 800 C118 650 160 492 244 392 C300 326 356 286 430 280 C520 274 590 332 632 430 C682 545 700 660 690 800 Z" fill="url(#hood)"/>
+  <path d="M142 800 C154 628 210 466 304 366 C344 325 382 304 420 300 C360 360 330 444 320 540 C310 646 328 730 360 800 Z" fill="#171226" opacity="0.82"/>
+  <path d="M454 282 C556 288 624 382 652 512 C674 618 684 712 676 800 L604 800 C616 662 594 514 540 412 C512 358 484 314 454 282 Z" fill="#3B2C5E" opacity="0.55"/>
+
+  <!-- neck and face -->
+  <path d="M354 534 C362 584 344 628 326 664 L448 700 C438 652 442 604 450 558 Z" fill="#B59DBE"/>
+  <ellipse cx="418" cy="462" rx="112" ry="146" fill="url(#skin)"/>
+  <path d="M322 458 C322 542 360 600 416 606 C470 602 510 548 516 470 C502 514 474 552 426 566 C378 556 340 516 322 458 Z" fill="#D8C2DB" opacity="0.44"/>
+
+  <!-- back hair -->
+  <path d="M292 398 C282 300 333 230 418 226 C510 224 556 306 552 420 C550 506 578 612 612 710 C562 734 510 744 464 740 C486 666 484 594 468 534 C448 598 430 650 398 700 C362 676 334 642 316 598 C302 542 296 468 292 398 Z" fill="url(#hair)"/>
+
+  <!-- hood rim -->
+  <path d="M270 412 C286 312 342 252 420 248 C500 246 558 306 578 408 C564 322 512 276 448 274 C374 274 314 326 292 414 Z" fill="#4B3A72" opacity="0.75"/>
+
+  <!-- bangs -->
+  <path d="M316 440 C316 332 362 270 428 266 C490 264 524 320 528 406 C510 352 478 322 446 316 C456 352 440 386 414 410 C420 374 416 342 402 320 C378 354 356 386 342 436 C336 462 326 500 316 536 C306 512 304 476 316 440 Z" fill="url(#hair)"/>
+  <path d="M446 316 C470 324 492 350 500 386 C480 356 458 344 438 344 Z" fill="#A79BC8" opacity="0.8"/>
+  <path d="M356 316 C370 298 390 286 414 282 C390 306 372 336 362 366 Z" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- eyes and facial features -->
+  <path d="M350 468 C366 452 390 450 406 462 C392 478 366 480 350 468 Z" fill="#F8F4FB"/>
+  <ellipse cx="380" cy="466" rx="13" ry="15" fill="#6B3FA0"/>
+  <ellipse cx="380" cy="469" rx="7" ry="9" fill="#2A1744"/>
+  <circle cx="375" cy="459" r="4" fill="#FFFFFF"/>
+  <path d="M344 460 C362 442 390 442 410 456" fill="none" stroke="#5B4B76" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M438 464 C450 452 470 452 486 462 C474 476 452 478 438 464 Z" fill="#F8F4FB"/>
+  <ellipse cx="462" cy="464" rx="12" ry="14" fill="#6B3FA0"/>
+  <ellipse cx="462" cy="467" rx="6" ry="8" fill="#2A1744"/>
+  <circle cx="458" cy="458" r="3.5" fill="#FFFFFF"/>
+  <path d="M434 458 C452 444 474 444 492 458" fill="none" stroke="#5B4B76" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M414 492 C412 506 406 516 412 522 C418 526 426 522 428 516" fill="none" stroke="#B18FAF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M398 548 C410 552 426 552 438 546 C430 560 408 558 398 548 Z" fill="#9A6C98"/>
+
+  <!-- hair strands over face -->
+  <path d="M400 320 C382 376 352 428 314 480 C342 452 372 414 392 374 C398 354 400 336 400 320 Z" fill="url(#hair)"/>
+  <path d="M438 320 C452 366 470 404 500 446 C482 404 466 364 456 328 Z" fill="#B9B0D4" opacity="0.9"/>
+
+  <!-- headphones -->
+  <path d="M270 462 C254 300 336 210 426 208 C524 206 596 306 572 464" fill="none" stroke="#12101C" stroke-width="34" stroke-linecap="round"/>
+  <path d="M276 442 C270 308 340 228 424 224 C510 220 572 306 566 438" fill="none" stroke="#4A3A70" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <g transform="rotate(-8 286 464)">
+    <rect x="238" y="378" width="86" height="178" rx="40" fill="url(#cup)" stroke="#6A5A90" stroke-width="5"/>
+    <rect x="254" y="398" width="54" height="138" rx="27" fill="#2D2740"/>
+    <ellipse cx="281" cy="468" rx="15" ry="44" fill="#7B57B5" opacity="0.65"/>
+  </g>
+  <g transform="rotate(8 548 464)">
+    <rect x="514" y="378" width="82" height="176" rx="39" fill="url(#cup)" stroke="#6A5A90" stroke-width="5"/>
+    <rect x="530" y="398" width="50" height="136" rx="25" fill="#2D2740"/>
+    <ellipse cx="554" cy="466" rx="14" ry="42" fill="#7B57B5" opacity="0.55"/>
+  </g>
+  <path d="M238 488 C214 520 198 566 206 616" fill="none" stroke="#131019" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- clothing folds -->
+  <path d="M274 720 C332 678 452 664 558 728 C502 712 420 714 360 760 Z" fill="#2A2144" opacity="0.7"/>
+  <path d="M236 800 C260 708 324 646 390 636 C344 678 310 738 298 800 Z" fill="#0D0B15" opacity="0.55"/>
+
+  <!-- foreground blossoms -->
+  <g>
+    <use xlink:href="#blossom" transform="translate(84 708) scale(1.25)"/>
+    <use xlink:href="#blossom" transform="translate(154 756) scale(0.8)"/>
+    <use xlink:href="#blossom" transform="translate(48 622) scale(0.7)"/>
+    <use xlink:href="#blossom" transform="translate(724 622) scale(1.05)"/>
+    <use xlink:href="#blossom" transform="translate(682 712) scale(0.72)"/>
+    <use xlink:href="#blossom" transform="translate(756 744) scale(0.6)"/>
+    <use xlink:href="#blossom" transform="translate(648 62) scale(0.66)"/>
+  </g>
+
+  <!-- soft vignette -->
+  <rect width="800" height="800" fill="none"/>
+  <path d="M0 0h800v800H0z" fill="url(#bg)" opacity="0"/>
+</svg>
